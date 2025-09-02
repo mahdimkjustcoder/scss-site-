@@ -1,0 +1,23 @@
+@mixin header-container-style{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+@mixin btn{
+    padding: 14px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    
+}
+@mixin transition($property, $duration) {
+  --wekit-transition: $property $duration;
+  --ms-transition: $property $duration;
+  --o-transition: $property $duration;
+  transition: $property $duration;
+}
+@mixin bottom-line{
+    border-bottom:1px solid blueviolet ;
+    padding-bottom: 3px;
+    width: fit-content;
+}
